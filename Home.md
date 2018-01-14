@@ -11,10 +11,10 @@ Schematic and PCB design
 
 Component search and evaluation / Ordering
 
-Assembly
+Assembly & Hardware testing
 
 Firmware development
 
-Testing Hard- & Software
+Software testing
 
 
