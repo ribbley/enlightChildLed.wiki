@@ -7,16 +7,16 @@ Also I want to document the whole creation of this board, for myself and for oth
 
 ***
 
-[Idea](https://github.com/ribbley/enlightChildLed/wiki/Idea)
+[Idea](https://github.com/ribbley/enlightChildLed/wiki/Idea) [Complete]
 
-[Schematic and PCB design](https://github.com/ribbley/enlightChildLed/wiki/Schematic-and-PCB-design)
+[Schematic and PCB design](https://github.com/ribbley/enlightChildLed/wiki/Schematic-and-PCB-design) [In Progress]
 
-[Component search and evaluation / Ordering](https://github.com/ribbley/enlightChildLed/wiki/Component-search-&-ordering)
+[Component search and evaluation / Ordering](https://github.com/ribbley/enlightChildLed/wiki/Component-search-&-ordering) [In Progress]
 
-[Assembly & Hardware testing](https://github.com/ribbley/enlightChildLed/wiki/Assembly-&-Hardware-testing)
+[Assembly & Hardware testing](https://github.com/ribbley/enlightChildLed/wiki/Assembly-&-Hardware-testing) [In Progress]
 
-[Firmware development](https://github.com/ribbley/enlightChildLed/wiki/Firmware-development)
+[Firmware development](https://github.com/ribbley/enlightChildLed/wiki/Firmware-development) [In Progress]
 
-[Software testing](https://github.com/ribbley/enlightChildLed/wiki/Software-testing)
+[Software testing](https://github.com/ribbley/enlightChildLed/wiki/Software-testing) [In Progress]
 
 
