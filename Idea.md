@@ -1,1 +1,7 @@
-Where are the ideas in this project from?
+## Where are the ideas in this project from?
+I wanted to create a usable product, something I can refer to while applying for jobs and also just give to someone's hands to play with. The answer to the question: "What are you doing in your job?"
+LEDs are one of the primary sources of fascination for electronic beginners. It's easy to add them to a layout and with a combination of RGB you have the opportunity to fill a 32kB flash with light transitions and cool effects. How much cooler would it be, giving this programmability into the hands of small children? Hands on, like the small magnetic tables, we used as children to draw simple sketches.
+
+### Special mention:
+As an electrical engineer, I appreciate the importance of a good mechanical enclosure. Sadly, many people hush before any direct contact to electronics. After reading Hackaday's blog one day, I embraced the idea of creating a PCB that is usable as is. Check it out: [https://hackaday.com/2017/10/25/a-passive-mixer-from-concept-to-shelf/#more-278295](https://hackaday.com/2017/10/25/a-passive-mixer-from-concept-to-shelf/#more-278295)
+Hopefully, as this toy is primary aimed for the hands of children, some may develop the same fascination for electronics as me, seeing all the little components working together.
