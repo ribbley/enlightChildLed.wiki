@@ -18,11 +18,25 @@ The BOOT0 pin has a special function. The STM microcontroller has a fixed bootlo
 
 ### Other
 * Voltage supply
+
+The input voltage will vary between 3.6V - 5.0V. It should be possible to power the circuit with 3x AA 1.5V batteries, or via USB. We don't want to be super efficient, so a buck converter is not really necessary. It increases BOM costs and induces more noise into the circuit, then a low-dropout regulator. We aim for 3.3V as the µC supply voltage. The user can cut the voltage input through a dedicated switch, so we can pull the enable pin directly to the input line. The resistor is not necessary, but opens up the possibility to cut this connection. Some input capacitance is added, to buffer the voltage.
+
 * Potentiometers
+
+We add three potentiometers, which we can read through the µC ADC channels. This will allow to adjust the amount of red, green and blue light in the separate pixels.
 * Buttons
+
+Three simple normally open switches are used as buttons, for user input. Possible functions of these will be to select a specific pixel, to switch between selection modes or to save a pixel array. We add a capacitor to each button input, mechanical switches tend to trigger a sequence of pulses before completely changing state. The capacitor is therefore used for debouncing.
 * VCC Sense
+
+We try to sense the input voltage of the low-dropout regulator. We need to break it down, to be readable by the 3.3V tolerant ADC.
+
 * Input Supply Switch
+
+A switch is added, to cut the connection between batteries and the circuit. Additionally, if connected, the circuit can be powered through USB. USB specs recommend using a 10µF capacitor at the USB input, to buffer the voltage line which can drop a bit through long wires/high currents.
 * WS2812B LEDs
+
+These LEDs are fantastic, with just one input pin from a µC, they all can be controlled, with 8 bit precision per color. They need a lot of µC resources, but those are cheap and do not increase material cost. The datasheet suggests adding a 100nF capacitor to each LED, to buffer the voltage drawn by each pixel.
 
 
 # PCB design
